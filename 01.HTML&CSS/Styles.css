@@ -35,17 +35,76 @@
 ul{display:flex;}
 li{margin-right: 10px;}
 
-.Botones{
-    color: black;
+a{
+    text-decoration: none;
+    color:#222222;
     font-family:Poppins;
     font-size:16px;
     font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 0%;
+
 }
 
 .Botones:hover{
-    color:white;
+    a{
+        color:white
+    }
     background-color: black;
     border-width:81px;
     border-top:33px;
     border-radius: 9px;
+}
+
+span{
+    font-family: Poppins;
+    color: #222222;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    vertical-align:middle;
+
+    background-color: #F1F1F1;
+    border-radius: 23px;
+    border-width: 324px;
+    border-top: 197px;
+    border-left: 135px;
+    border-radius: 23px;
+}
+
+h1{
+    font-family: Satoshi;
+    color: #222222;
+    font-weight: 900;
+    font-size: 90px;
+    line-height:87px;
+    letter-spacing: -1%;
+}
+
+h2{
+    font-family: Satoshi;
+    color:#222222;
+    font-weight: 900;
+    font-size: 90px;
+    line-height: 116px;
+    letter-spacing: -1%;
+}
+
+p{
+    font-family: Satoshi;
+    color:#676767;
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 32px;
+    letter-spacing: 0.5%;
+}
+
+#Candado{
+    width:501.5520324707031;
+    height: 590px;
+    top: 197px;
+    left: 792.45px;
+    border-radius: 20px;
+    margin-left: auto;
 }
