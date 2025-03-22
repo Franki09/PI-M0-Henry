@@ -1,19 +1,37 @@
 function checkLongitud(longitud) {
-  /* TU CODIGO */
+/* TU CODIGO */
+  if(longitud === null){
+    return("Debe ingresar la longitud");
+  }
 
+  if(typeof longitud != "string"){
+    return("La longitud recibida no es válida")
+  }
+
+  if (longitud < 3){
+    return("La longitud debe ser mayor o igual a 3")
+  }
+
+  if (longitud > 10){
+    return("La longitud debe ser menor o igual a 10")
+  }
+
+if
 }
+
+
 
 function generarContrasena(longitud, incluirEspeciales, incluirNumeros, incluirMayusculas ) {
   /* TU CODIGO */
-  var letras = null;
+  var letras = "abcdefghijklmnñopqrstuvwxyz";
 
-  var numeros = null;
+  var numeros = "0123456789";
 
-  var especiales = null;
+  var especiales = "(){}[]-_!?/.,<>*#$@%";
 
-  var letrasMayusculas = null
+  var letrasMayusculas ="ABCDEFGHIJKLMNÑOPQRSTUVWXYZ"
 
-  var caracteresDisponibles = null;
+  var caracteresDisponibles = "abcdefghijklmnñopqrstuvwxyz";
 
   if () {
       
