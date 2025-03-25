@@ -1,72 +1,55 @@
-#Fondo{
+#Header{
     background-color: #F1F1F1;
     /* border: 2px solid black; */
-    height: 6em;
+    height: 89px;
+    padding: 0 65px;
     display: flex;
-    
-}
-
-#HenryLogo{
-
-    width: 144.77896118164062px;
-    height:27px;
-    top: 36px;
-    left: 65px;
-}
-
-#CajaLogo{
-    /* border: solid 2px black; */
-    margin:2em;
-    display: flex;
-    justify-content:flex-start;
-}
-
-#Nav{
-    /* border: 2px solid black;
-    background-color: yellow; */
-    margin-left: auto;
-    width: 70vw;
-    padding:1em;
-    display:flex;
-    justify-content: flex-end;
+    justify-content: space-between;
     align-items: center;
-    
-    
 }
 
-ul{display:flex;}
-li{margin-right: 50px;}
+/* ul */
+.nav-links{
+    width: 888px;
+    display:flex;
+    justify-content: end;
+    justify-content: space-between;
+    }
 
-a{
+.nav-links > li > a{
     text-decoration: none;
     color:#222222;
     font-family:"Poppins";
     font-size:16px;
     font-weight: 500;
-    line-height: 100%;
-    letter-spacing: 0%;
-
+    padding: 10px 15px;
 }
 
-.Botones:hover{
-    a{
-        color:white
-    }
+.nav-links > li > a:hover{
+    color: #FFFFFF;
     background-color: black;
     border-width:81px;
+    height: 33px;
     border-top:33px;
     border-radius: 9px;
 }
 
-/* personalidad personalizada */
+section{
+    /* background-color: aqua; */
+    margin-top: 110px;
+    gap: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+/* seguridad personalizada */
 span{
     font-family: "Poppins";
     color: #222222;
     font-weight: 500;
     font-size: 16px;
-    line-height: 16px;
-    letter-spacing: 0%;
     vertical-align:middle;
+    padding: 10px 20px;
 
     background-color: #F1F1F1;
     border-radius: 23px;
@@ -79,75 +62,38 @@ span{
 
 /* Henry */
 h1{
-    font-family: "Satoshi";
+    font-family: "Satoshi", sans-serif;
     color: #222222;
     font-weight: 900;
     font-size: 90px;
     line-height:87px;
     letter-spacing: -1%;
     padding-top: 60px;
-    padding-bottom: 15px;
+    padding-bottom: 25px;
 }
 
 /* security SAS */
 h2{ 
-    font-family: "Satoshi";
+    font-family: "Satoshi", sans-serif;
     color:#222222;
     font-weight: 900;
     font-size: 90px;
     line-height: 116px;
     letter-spacing: -1%;
-    margin: auto;
-    padding-left: 20px;
+    padding: 0 35px;
+    padding-bottom: 10px;
 
     background-color: #FFFF00;
-    border-width: 608px;
-    height: 117px;
-    border-top: 391px;
-    border-left: 128px;
     border-radius: 418px;
 }
 
 /* protegemos tus datos */
 p{
-    font-family: "Satoshi";
+    font-family: "Satoshi", sans-serif;
     color:#676767;
     font-weight: 500;
     font-size: 30px;
     line-height: 32px;
     letter-spacing: 0.5%;
-    padding-top: 40px;
-}
-
-#Candado{
-    width:501.5520324707031;
-    height: 590px;
-    top: 197px;
-    left: 792.45px;
-    border-radius: 20px;
-    margin-right: 6em;
-    
-}
-
-section{
-    /* background-color: aqua; */
-    margin-top: 5em;
-    display: flex;
-    justify-content: center;
-
-
-}article{
-    /* border: solid 5px black; */
-    width: 65vw;
-    padding: 0em 7.5em;
-    
-    
-}
-
-figure{
-    /* border: solid 5px black; */
-    width: 50vw;
-    margin-left: auto;
-    display: flex;
-    justify-content: center;
+    margin-top: 40px;
 }
