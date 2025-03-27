@@ -1,99 +1,100 @@
-#Header{
-    background-color: #F1F1F1;
-    /* border: 2px solid black; */
-    height: 89px;
-    padding: 0 65px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+#Header {
+  background-color: #f1f1f1;
+  /* border: 2px solid black; */
+  height: 89px;
+  padding: 0 65px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 /* ul */
-.nav-links{
-    width: 888px;
-    display:flex;
-    justify-content: end;
-    justify-content: space-between;
-    }
-
-.nav-links > li > a{
-    text-decoration: none;
-    color:#222222;
-    font-family:"Poppins";
-    font-size:16px;
-    font-weight: 500;
-    padding: 10px 15px;
+.nav-links {
+  width: 888px;
+  display: flex;
+  justify-content: end;
+  justify-content: space-between;
 }
 
-.nav-links > li > a:hover{
-    color: #FFFFFF;
-    background-color: black;
-    border-width:81px;
-    height: 33px;
-    border-top:33px;
-    border-radius: 9px;
+.nav-links>li>a {
+  text-decoration: none;
+  text-align: center;
+  color: #222222;
+  font-family: "Poppins", serif;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 4px 16px 5px 16px;
 }
 
-section{
-    /* background-color: aqua; */
-    margin-top: 110px;
-    gap: 50px;
-    display: flex;
-    justify-content: center;
+.nav-links>li>a:hover {
+  color: #ffffff;
+  background-color: black;
+  border-width: 81px;
+  height: 33px;
+  border-top: 33px;
+  border-radius: 9px;
+}
+
+section {
+  /* background-color: aqua; */
+  margin-top: 110px;
+  gap: 50px;
+  display: flex;
+  justify-content: center;
 }
 
 /* seguridad personalizada */
-span{
-    font-family: "Poppins";
-    color: #222222;
-    font-weight: 500;
-    font-size: 16px;
-    vertical-align:middle;
-    padding: 10px 20px;
+span {
+  font-family: "Poppins", sans-serif;
+  color: #222222;
+  font-weight: 500;
+  font-size: 16px;
+  vertical-align: middle;
+  padding: 10px 20px;
 
-    background-color: #F1F1F1;
-    border-radius: 23px;
-    border-width: 324px;
-    border-top: 197px;
-    border-left: 135px;
-    border-radius: 23px;
-    height: 46px;
+  background-color: #f1f1f1;
+  border-radius: 23px;
+  border-width: 324px;
+  border-top: 197px;
+  border-left: 135px;
+  border-radius: 23px;
+  height: 46px;
 }
 
 /* Henry */
-h1{
-    font-family: "Satoshi", sans-serif;
-    color: #222222;
-    font-weight: 900;
-    font-size: 90px;
-    line-height:87px;
-    letter-spacing: -1%;
-    padding-top: 60px;
-    padding-bottom: 25px;
+h1 {
+  font-family: "Satoshi", sans-serif;
+  color: #222222;
+  font-weight: 900;
+  font-size: 90px;
+  line-height: 87px;
+  letter-spacing: -1%;
+  padding-top: 60px;
+  padding-bottom: 25px;
 }
 
 /* security SAS */
-h2{ 
-    font-family: "Satoshi", sans-serif;
-    color:#222222;
-    font-weight: 900;
-    font-size: 90px;
-    line-height: 116px;
-    letter-spacing: -1%;
-    padding: 0 35px;
-    padding-bottom: 10px;
+h2 {
+  font-family: "Satoshi", sans-serif;
+  color: #222222;
+  font-weight: 900;
+  font-size: 90px;
+  line-height: 116px;
+  letter-spacing: -1%;
+  padding: 0 35px;
+  padding-bottom: 10px;
 
-    background-color: #FFFF00;
-    border-radius: 418px;
+  background-color: #ffff00;
+  border-radius: 418px;
 }
 
 /* protegemos tus datos */
-p{
-    font-family: "Satoshi", sans-serif;
-    color:#676767;
-    font-weight: 500;
-    font-size: 30px;
-    line-height: 32px;
-    letter-spacing: 0.5%;
-    margin-top: 40px;
+p {
+  font-family: "Satoshi", sans-serif;
+  color: #676767;
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 32px;
+  letter-spacing: 0.5%;
+  margin-top: 40px;
 }
