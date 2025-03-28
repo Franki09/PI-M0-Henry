@@ -47,77 +47,19 @@ function generarContrasena(longitud, incluirEspeciales, incluirNumeros, incluirM
 
   var contrasena = "";
 
-  if (longitud >= 3) {
+  // for (var i = 0; i < longitud; i++) {
+  //   var valorAleatorio = Math.random() * caracteresDisponibles.length;
+  //   var indice = Math.floor(valorAleatorio);
+  //   var caracter = caracteresDisponibles.charAt(indice);
+  //   contrasena += caracter;
+  // }
+
+  while (contrasena.length < longitud) {
     var valorAleatorio = Math.random() * caracteresDisponibles.length;
     var indice = Math.floor(valorAleatorio);
     var caracter = caracteresDisponibles.charAt(indice);
     contrasena += caracter;
-
-    while (longitud <= 10) {
-      return (contrasena + 1)
-    }
-
   }
-
-  // var valorAleatorio = Math.random() * caracteresDisponibles.length;
-  //   var indice = Math.floor(valorAleatorio);
-  //   var caracter = caracteresDisponibles.charAt(indice);
-  //   contrasena += caracter;
-
-  //   var valorAleatorio = Math.random() * caracteresDisponibles.length;
-  //   var indice = Math.floor(valorAleatorio);
-  //   var caracter = caracteresDisponibles.charAt(indice);
-  //   contrasena += caracter;
-  // }
-
-  // if (longitud >= 4) {
-  //   var valorAleatorio = Math.random() * caracteresDisponibles.length;
-  //   var indice = Math.floor(valorAleatorio);
-  //   var caracter = caracteresDisponibles.charAt(indice);
-  //   contrasena += caracter;
-  // }
-
-  // if (longitud >= 5) {
-  //   var valorAleatorio = Math.random() * caracteresDisponibles.length;
-  //   var indice = Math.floor(valorAleatorio);
-  //   var caracter = caracteresDisponibles.charAt(indice);
-  //   contrasena += caracter;
-  // }
-
-  // if (longitud >= 6) {
-  //   var valorAleatorio = Math.random() * caracteresDisponibles.length;
-  //   var indice = Math.floor(valorAleatorio);
-  //   var caracter = caracteresDisponibles.charAt(indice);
-  //   contrasena += caracter;
-  // }
-
-  // if (longitud >= 7) {
-  //   var valorAleatorio = Math.random() * caracteresDisponibles.length;
-  //   var indice = Math.floor(valorAleatorio);
-  //   var caracter = caracteresDisponibles.charAt(indice);
-  //   contrasena += caracter;
-  // }
-
-  // if (longitud >= 8) {
-  //   var valorAleatorio = Math.random() * caracteresDisponibles.length;
-  //   var indice = Math.floor(valorAleatorio);
-  //   var caracter = caracteresDisponibles.charAt(indice);
-  //   contrasena += caracter;
-  // }
-
-  // if (longitud >= 9) {
-  //   var valorAleatorio = Math.random() * caracteresDisponibles.length;
-  //   var indice = Math.floor(valorAleatorio);
-  //   var caracter = caracteresDisponibles.charAt(indice);
-  //   contrasena += caracter;
-  // }
-
-  // if (longitud >= 10) {
-  //   var valorAleatorio = Math.random() * caracteresDisponibles.length;
-  //   var indice = Math.floor(valorAleatorio);
-  //   var caracter = caracteresDisponibles.charAt(indice);
-  //   contrasena += caracter;
-  // }
 
   return "Contraseña generada: " + contrasena;
 }
