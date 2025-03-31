@@ -2,24 +2,29 @@
 const { perfiles } = require("../build/js/perfiles.js")
 
 var asistente = {
-    verPerfiles: function(opcion){
+    verPerfiles: function (opcion) {
         /* TU CODIGO */
-      
-    },
-    
-    verPerfilesPorAntiguedad: function(){
-        /* TU CODIGO */
-        
-    },
+        var opcionElegida = []
 
-    verAdministradores: function(){
-        /* TU CODIGO */
+
+
+
 
     },
 
-    modificarAcceso: function(usuario, codigo){
+    verPerfilesPorAntiguedad: function () {
         /* TU CODIGO */
-        
+
+    },
+
+    verAdministradores: function () {
+        /* TU CODIGO */
+
+    },
+
+    modificarAcceso: function (usuario, codigo) {
+        /* TU CODIGO */
+
     }
 }
 
