@@ -47,13 +47,6 @@ function generarContrasena(longitud, incluirEspeciales, incluirNumeros, incluirM
 
   var contrasena = "";
 
-  // for (var i = 0; i < longitud; i++) {
-  //   var valorAleatorio = Math.random() * caracteresDisponibles.length;
-  //   var indice = Math.floor(valorAleatorio);
-  //   var caracter = caracteresDisponibles.charAt(indice);
-  //   contrasena += caracter;
-  // }
-
   while (contrasena.length < longitud) {
     var valorAleatorio = Math.random() * caracteresDisponibles.length;
     var indice = Math.floor(valorAleatorio);

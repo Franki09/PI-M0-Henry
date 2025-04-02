@@ -19,14 +19,6 @@ function cajaFuerte(codigoSecreto, cantidadIntentos) {
 function validarNumerosRepetidos(codigo) {
   /* TU CODIGO */
 
-  // CON DOBLE FOR
-  // for (var i = 0; i < codigo.length - 1; i++) {
-  //   for (var j = i + 1; j < codigo.length; j++) {
-  //     if (codigo[i] == codigo[j]) return true;
-  //   }
-  // }
-
-  // CON SET
   var setDeNumeros = new Set(codigo);
 
   return setDeNumeros.size !== codigo.length;

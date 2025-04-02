@@ -56,13 +56,6 @@ function generarContrasena(longitud, incluirEspeciales, incluirNumeros, incluirM
 
   var contrasena = "";
 
-  // for (var i = 0; i < longitud; i++) {
-  //   var valorAleatorio = Math.random() * caracteresDisponibles.length;
-  //   var indice = Math.floor(valorAleatorio);
-  //   var caracter = caracteresDisponibles.charAt(indice);
-  //   contrasena += caracter;
-  // }
-
   while (contrasena.length < longitud) {
     var valorAleatorio = Math.random() * caracteresDisponibles.length;
     var indice = Math.floor(valorAleatorio);
@@ -109,14 +102,6 @@ function cajaFuerte(codigoSecreto, cantidadIntentos) {
 function validarNumerosRepetidos(codigo) {
   /* TU CODIGO */
 
-  // CON DOBLE FOR
-  // for (var i = 0; i < codigo.length - 1; i++) {
-  //   for (var j = i + 1; j < codigo.length; j++) {
-  //     if (codigo[i] == codigo[j]) return true;
-  //   }
-  // }
-
-  // CON SET
   var setDeNumeros = new Set(codigo);
 
   return setDeNumeros.size !== codigo.length;
@@ -319,7 +304,7 @@ var asistente = {
         findPerfil.codigo = codigo;
         return "codigo de acceso modificado";
     },
-}
+};
 
 // <----- NO TOCAR ------->
 module.exports = {
