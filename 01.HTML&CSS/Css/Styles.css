@@ -8,12 +8,22 @@
   align-items: center;
 }
 
+.CajaLogo {
+  margin-top: 5px;
+}
+
+.logo {
+  width: 144.78px;
+  height: 27px;
+}
+
 /* ul */
 .nav-links {
   width: 888px;
+  height: 30px;
   display: flex;
-  justify-content: end;
-  justify-content: space-between;
+  justify-content: space-around;
+  margin-top: 8px;
 }
 
 .nav-links>li>a {
